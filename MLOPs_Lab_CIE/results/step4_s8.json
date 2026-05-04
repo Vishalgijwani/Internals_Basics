@@ -1,0 +1,17 @@
+{
+  "status": "success",
+  "registered_model_name": "optiscan-diagnosis-time-min-predictor",
+  "model_type": "SVR",
+  "combined_rows": 160,
+  "test_size": 0.2,
+  "random_state": 42,
+  "champion_uri": "models:/optiscan-diagnosis-time-min-predictor@live",
+  "champion_mae": 6.265613638845462,
+  "retrained_mae": 6.574910966191519,
+  "mae_improvement": -0.30929732734605686,
+  "promotion_threshold_mae": 1.0,
+  "promoted": false,
+  "new_run_id": null,
+  "new_registry_version": null,
+  "error": null
+}

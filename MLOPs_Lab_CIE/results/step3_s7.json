@@ -1,0 +1,15 @@
+{
+  "status": "success",
+  "registered_model_name": "optiscan-diagnosis-time-min-predictor",
+  "model_type": "SVR",
+  "split_random_state": 99,
+  "test_size": 0.2,
+  "version_1_mae": 7.364238740167604,
+  "version_2_mae": 8.12405857351939,
+  "version_2_run_id": "18ca6bd6c24f467aada2f5323b5bf022",
+  "version_2_registry_version": 6,
+  "winner_is_version_2": false,
+  "alias": "live",
+  "live_version": 1,
+  "error": null
+}

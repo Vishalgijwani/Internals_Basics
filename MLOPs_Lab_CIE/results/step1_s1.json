@@ -1,0 +1,35 @@
+{
+  "status": "success",
+  "experiment_name": "optiscan-diagnosis-time-min",
+  "mlflow_tag_priority": "high",
+  "test_size": 0.2,
+  "random_state": 42,
+  "target_column": "diagnosis_time_min",
+  "feature_columns": [
+    "age",
+    "blood_pressure",
+    "glucose"
+  ],
+  "models_evaluated": {
+    "SVR": {
+      "mae": 6.966443128338143,
+      "rmse": 8.612055664350683,
+      "r2": 0.007886436231336003
+    },
+    "RandomForestRegressor": {
+      "mae": 7.299506755247304,
+      "rmse": 8.811729134993946,
+      "r2": -0.03865187245201529
+    }
+  },
+  "best_model": "SVR",
+  "best_run_id": "e7b076c492634eb0adf2698a5dfe54ee",
+  "best_metrics": {
+    "mae": 6.966443128338143,
+    "rmse": 8.612055664350683,
+    "r2": 0.007886436231336003
+  },
+  "saved_model_path": "models/best_model.pkl",
+  "run_id_file": "models/run_id.txt",
+  "error": null
+}

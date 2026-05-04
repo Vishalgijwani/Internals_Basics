@@ -1,0 +1,8 @@
+{
+  "status": "success",
+  "registered_model_name": "optiscan-diagnosis-time-min-predictor",
+  "version": 4,
+  "run_id": "e7b076c492634eb0adf2698a5dfe54ee",
+  "model_uri": "runs:/e7b076c492634eb0adf2698a5dfe54ee/model",
+  "error": null
+}
